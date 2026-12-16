@@ -49,11 +49,14 @@
          statement of its script puts a second policy in this head that
          lets a form go only to the services named here and the ones this
          visitor added (src/outer/narrowPolicy.ts). The browser enforces
-         both. The page asks no service anything, with one or without.
-         Beyond its own files and a world's, the one thing it sends is a
-         count of the worlds opened in it, and only when the build names
-         where counts go (WEBVERSE_COUNT, a webverse-count meta beside the
-         frames domain; src/outer/visitCount.ts). Scripts, workers, styles
+         both. The page asks a hand-over service nothing, with one or
+         without. Beyond its own files and a world's, it sends a count of
+         the worlds opened in it, only when the build names where counts go
+         (WEBVERSE_COUNT, a webverse-count meta beside the frames domain;
+         src/outer/visitCount.ts), and it asks for the file of each service
+         the build names, after a world is in (WEBVERSE_SERVICES, a
+         webverse-services meta; src/outer/serviceFile.ts): words and links,
+         which it shows as text and never runs. Scripts, workers, styles
          and fonts stay this page's own.
 
          The value may name several services, each with what the menu is
@@ -75,7 +78,7 @@
          folder, so the page works with no network; a host page lists its
          own. -->
     <script type="application/json" id="webverse-worlds">[{"title":"The city","url":"https://worlds.worldhub.me/w/w_qxjHoD9q4FqE/index.veml"},{"title":"The games room","url":"https://worlds.worldhub.me/w/w_Cp62qBnTbkjo/index.veml"},{"title":"Bring your own","url":"https://worlds.worldhub.me/w/w_pYXKwoI4BvMT/index.veml"}]</script>
-    <script type="module" crossorigin src="./outer-assets/app-BfTwyg6Z.js"></script>
+    <script type="module" crossorigin src="./outer-assets/app-BzlwKxnd.js"></script>
     <link rel="modulepreload" crossorigin href="./outer-assets/importHandoff-BpKNJpY4.js">
     <link rel="stylesheet" crossorigin href="./outer-assets/app-B8iN_r78.css">
   </head>
